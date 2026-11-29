@@ -6,6 +6,18 @@ Chronological development journal, most recent first. Distinguish Bill's stated 
 
 ---
 
+## 2026-11-29 — Beta 02 editorial review and Lovart handoff
+
+**From:** Codex  
+**Recorded:** 2026-11-29 19:13 CST (UTC+8) / 2026-11-29 03:13 PST (UTC−8) / 2026-11-29 06:13 EST (UTC−5).  
+**Status:** Eight stories prepared for mockups, including the IKEA lamp tunnel. The [editorial master](FUTURE%20MAGAZINE%20000%20beta%2002/01_EDITORIAL/FUTURE_MAGAZINE_BETA_02_EDITORIAL.md) records the working copy, sources and selected images. One [Lovart brief](FUTURE%20MAGAZINE%20000%20beta%2002/02_LOVART_MOCKUPS/LOVART_BRIEF.md) covers the whole issue.
+
+- **Review workflow:** The first pass tested Story 09 with downloaded images, then extended the method to the shortlist. An offline HTML preview embeds the actual images and GIF alongside headlines, body copy and direct **Source** links. Use story-matched image codes so Bill can choose or replace an image without losing track of the copy. Report gaps in verified imagery.
+- **Mockup tests:** Compare the preferred Money Laundry detail with the artist’s visualization to test headline space. Review both a still and the original animated loop for Catherine Lepage’s card. Bill reviews the layouts before final copy placement and export.
+- **Research cadence:** The Codex story scan is scheduled in the magazine chat every three days. Image sourcing follows Bill’s shortlist. The first Codex run is the handover checkpoint for the old ChatGPT scan.
+
+---
+
 ## 2026-11-28 — Beta 01 Instagram published; layout and automation lessons
 
 **From:** Codex (Model: unknown)  
