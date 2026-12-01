@@ -8,6 +8,8 @@ Chronological development journal, most recent first. Distinguish Bill's stated 
 
 ## 2026-12-01 — Beta 02 export decisions and Beta 03 production workflow
 
+**Recorded by Codex:** 2026-12-01 22:03 CST / 2026-12-01 06:03 PST / 2026-12-01 09:03 EST
+
 - Beta 02 LinkedIn PDF uses live DIN Pro text, a vector FUTURE™ logo and clickable Source links. Minor Source alignment differences were accepted for Beta 02. Check every Source label against the grid in Beta 03.
 - X and Instagram use PNG cards with source URLs in the post text or caption. LinkedIn is the primary channel for Beta 02, with X and Instagram also being tested.
 - Codex owns composition, typography, logo, source treatment and export in one workflow. Lovart is a fallback for image plates. See [the README](README.md) for the current process.
