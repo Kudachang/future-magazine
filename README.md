@@ -12,7 +12,7 @@
 1. **Locate the work:** inspect the **Desktop master** at `/Users/billho/Desktop/FUTURE _PROJECTS/FUTURE MAGAZINE/` and the correct issue subfolder *before* saving or editing. **Do not create a parallel project in Documents/ChatGPT or Downloads.**
 2. **Use the canonical deliverable paths below.** Keep editorial copy and source records in `01_EDITORIAL/`. File platform deliverables under `03_FINAL/`, in the existing platform folders.
 3. **Respect approved content and platforms:** use the editorial master; preserve source URLs and facts. **Beta 01's X images retain `Source`; later issues do not.** LinkedIn PDF sources must be clickable.
-4. **Production:** Codex can research/write and handle copy placement, clickable sources, exports, filing and QA; **Lovart owns the visual composition, headline typography, subtle `1/N` numbering, and official logo**. Agree the copy-safe area before Lovart designs the plate. The old external logo compositor is backup only.
+4. **Production:** Codex owns image composition, the grid, typography, Source treatment, the official logo, export and QA. Use Lovart only when Codex cannot prepare a suitable clean image plate.
 5. **Before making changes to existing files, ask Bill** about moves, overwrites, deletion, Trash, renaming, folder reorganizations or publishing. Never treat a draft as approval.
 6. **After any permitted save, open/check the actual file**, verify its path, contents and version; report **what was verified** and anything still unverified. Synchronize the Desktop README after an approved GitHub README change. Never claim completion from an intended action.
 
@@ -67,8 +67,8 @@ These are **research references**, not brand or format templates. Their audience
 1. **Discover and verify.** The assigned research AI (Codex or ChatGPT) prepares 18 distinct story candidates daily across a broad editorial range. For each, include a concise angle, a direct original-source URL, a visual or media link, the date, supporting sources where useful, and any verification gaps. Check dates, claims, and evidence of virality.
 2. **Select.** Bill marks candidates **Keep / Pass / Maybe** and may bring his own discoveries. Carry selected stories into editorial development. Record meaningful editorial decisions and treat individual choices as feedback.
 3. **Write and approve platform copy.** Codex and/or ChatGPT draft with Bill; Codex can own editorial work end to end. Prepare **English for global platforms** and **properly adapted Chinese for Rednote/Xiaohongshu and other selectively chosen China platforms**—not literal translation. Save approved headlines, one-/two-sentence story copy, longer captions and original URLs together in `01_EDITORIAL`, labeled by language and platform. Bill approves before visual production.
-4. **Brief Lovart before layout.** Supply the approved attention-grabbing headline, visual direction, images/assets, actual story count, official logo and a **planned clean space for up to two short sentences of body copy** plus discreet source treatment if needed. Lovart handles the **art direction, headline typography, `1/N` numbering and logo**, not a last-minute caption bar. Test one 1080 × 1350 (4:5) page at phone size before batch production. Save working exports in `02_LOVART_MOCKUPS`; route text changes to Bill.
-5. **Finish the visual master in Lovart; prepare platform exports in Codex.** Lovart places the original FUTURE™ logo and the approved headline/numbering. Codex places **approved short body copy** into the reserved area, adds **actual clickable source links** in PDFs where required, and creates platform-specific PNG/PDF exports without redesigning the image. Save platform deliverables under `03_FINAL/` in the existing platform folders. The external logo compositor is fallback only; never add a duplicate logo.
+4. **Compose the clean plate around the type.** Start from the highest-resolution selected image. Crop or extend it to fill a 1080 × 1350 (4:5) card while preserving the subject and leaving readable space for the headline, body, counter and logo. Proof one complete card at phone size before batching.
+5. **Lay out and export in one pass.** Codex applies the shared top-left headline anchor and body-copy grid, sets the DIN Pro typography and `1/N` counter, and adds the official logo and platform-specific Source treatment. Keep the headline, counter and logo one color per card. Check each Source label against the body grid and logo clearance. Save approved exports under `03_FINAL/` in the platform folders.
 6. **Get Bill's final review.** Present the branded artwork and its matching approved caption together for each intended platform. Check that the headline matches the approved copy, the language matches the platform, and the headline and logo read at phone size. Bill approves each artwork and caption pair for publication.
 7. **Bill publishes manually.** Bill personally posts the approved artwork and matching caption on each intended platform. AI collaborators hand off the approved materials and stop there.
 
@@ -115,7 +115,7 @@ Codex reported that the now-empty X export folder in `Documents/ChatGPT` was rem
 
 ## Platform exports and source links — current decisions (2026-11-28 HKT)
 
-**Navigation for future issues:** Prefer minimal **`1/N` … `N/N`** where `N` is the actual number of stories (e.g., `1/7`–`7/7` or `1/8`–`8/8`). Do **not** use explanatory `1 of 7`, swipe or scroll commands by default. Lovart designs the numbering into the master layout, with platform differences tested first. No retroactive Beta 01 edits without approval.
+**Navigation for future issues:** Codex sets discreet `1/N` numbering using the actual story count.
 
 Keep the canonical **verified source URLs** in the editorial master regardless of how a platform displays them. Later decisions below supersede earlier exploratory Beta 01 directions.
 
@@ -123,10 +123,10 @@ Keep the canonical **verified source URLs** in the editorial master regardless o
 |---|---|
 | **LinkedIn / Beta 01** | Upload **`03_FINAL/LinkedIn/FUTURE_MAGAZINE_BETA_01_Captioned_Source.pdf`**. Each PDF page has a clickable `Source` link to its approved article. Use Bill's **final LinkedIn copy verbatim**; when including sources in post text, use **full visible URLs** (pasted Markdown publisher links did not survive). |
 | **X / Beta 01 exception** | Use `03_FINAL/X/Story-01-Source.png` … `Story-07-Source.png`. **Retain the on-image `Source` labels.** Some existing cover art also says `SWIPE FOR MORE →`; this cue is **not appropriate for an X thread** but **do not retrofit Beta 01 without approval**. Matching `Post-01.txt` … `Post-07.txt` are historical drafts **still containing URLs**, not automatically publication-ready. Confirm current draft and obtain approval before posting. |
-| **Instagram** | Use 4:5 cards (1080 × 1350) and select **Original** in the web composer. Credit each story’s source in the caption. Keep verified URLs in the editorial master. |
-| **X / future issues** | One image plus one compact caption **per story**, all in one **vertical thread**: readers **scroll down**, not swipe. Prefer small **`1/N`, `2/N`, … `N/N`** numbering made by Lovart using the actual story count; no `SWIPE FOR MORE →` or mandatory scrolling prompt. **No on-image `Source` label; no separate source URL in the post.** Credit the reporting source naturally in the caption where appropriate; archive the original verified URL in the editorial master. |
-| **Design / future issues** | Beta 01's black footer was functional, but Bill **dislikes the black bar and text outlines**. **Keep Beta 01 unchanged.** Lovart must **design a naturally integrated area for up to two short sentences** in the 4:5 image **before** production, without covering key imagery. Lovart handles headline, discreet **`1/N`** numbering and official logo; Codex inserts approved short body copy into the reserved area and creates clickable PDF source links. Test one complete card at phone size before batch export. A second story page remains optional, not mandatory. |
-| **Lovart** | Finish the cover **and apply the original official FUTURE™ logo in Lovart**. The external compositor is fallback only; avoid a second logo-compositing pass. |
+| **Instagram / Beta 02 onward** | Export 4:5 PNGs (1080 × 1350). Select **Original** in the web composer. Put source URLs and credits in the caption and omit the on-image `Source` label. |
+| **X / Beta 02 onward** | Export 4:5 PNGs (1080 × 1350). Use one card and compact caption per story in a thread. Put source URLs and credits in the post text and omit the on-image `Source` label. |
+| **LinkedIn / Beta 02 onward** | Export a full-bleed 4:5 PDF with live, selectable DIN Pro typography, the official logo as vector artwork, and a clickable `Source` link inside each page. |
+| **Design / future issues** | Use a shared headline anchor and body-copy grid. Place copy where it reads clearly without obscuring the subject. Review the full set at phone size. |
 
 **Distribution roadmap:** Global English: LinkedIn, X and **Instagram**. China: **Rednote/Xiaohongshu (小红书)** is a priority, with additional Chinese platforms considered selectively, **not** a blanket multi-platform rollout. Confirm each platform's current format/navigation, copy and link behavior before exports. Chinese content must be edited for the audience, not merely translated. Do not publish without approval.
 
@@ -135,8 +135,8 @@ Keep the canonical **verified source URLs** in the editorial master regardless o
 ## Roles and approval gates
 
 - **Bill:** final editor/Creative Director; selects stories and approves copy, design, file operations that alter existing material, and publication.
-- **Codex (primary operator) / ChatGPT (optional collaborator):** research, fact-check, craft headlines and copy, preserve source URLs, organize and verify files, prepare platform versions, embed PDF links and update GitHub records when approved. Codex owns body-copy placement in Lovart's reserved area; no need to switch AIs for routine editorial work.
-- **Lovart:** art direction, strong visual master, **headline typography, understated `1/N` numbering and original official logo placement**; design an intentional readable area for up to two sentences of Codex-placed copy. Avoid separate black bars or outlined body text. Do not add a second logo or regenerate lettering in a raster image tool.
+- **Codex:** Owns research, editorial development, visual production, platform exports, QA and project records. Bill reviews and approves publication.
+- **Lovart:** Fallback for a clean image plate when needed. Codex handles the typography, counter, logo and export.
 - **Every AI:** read the master README and current issue's editorial master; save only in the canonical location; label drafts vs finals; check working links, phone-size readability, source/image rights and the final export before handoff. **Never assume a page is published because a draft is assembled.**
 
 ## Visual development — provisional
@@ -145,7 +145,7 @@ Keep the canonical **verified source URLs** in the editorial master regardless o
 - **Typography:** **DIN Pro**, consistent with FUTURE™'s existing visual work.
 - **Identity:** Use Bill's **official FUTURE™ logo artwork**, never AI-invented replacements. The Mac production folder contains the original transparent black, white, and chrome-F cover variants.
 - **Cover/headline:** Let **the extraordinary fact deliver the surprise**: immediately understandable, visually impactful, a genuine *“wow, that's crazy”* moment. **Do not manufacture mystery** or force readers to decode a clever teaser before understanding the story. The twist is in the news, not in confusing wordplay. Strong project imagery and clear editorial hierarchy.
-- **Supporting story copy:** At most **two short sentences on the visual card** where the approved format needs it, in the area designed by Lovart. Longer text may stay in the platform caption or be tested on a separate page; avoid clutter and decorative outlines.
+- **Supporting story copy:** Use up to two short sentences on the shared grid. Place longer text in the platform caption as needed.
 - **Template:** Bill may supply the first master card. AI should then extract a repeatable production system, test it and refine it under Bill's direction. The seven **Beta 01 English covers were approved**, but no permanent cross-issue design system is locked.
 - **Media rights:** AI should identify provenance, reuse permissions and feasible alternatives. Attribution is not permission. An AI-generated concept image must not be passed off as documentary evidence.
 
