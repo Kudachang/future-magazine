@@ -6,6 +6,16 @@ Chronological development journal, most recent first. Distinguish Bill's stated 
 
 ---
 
+## 2026-12-01 — Magazine website and editorial handoff
+
+**Recorded by Codex:** 2026-12-02 14:14 Shanghai (UTC+8) / 2026-12-01 22:14 PST (UTC−8) / 2026-12-02 01:14 EST (UTC−5).
+
+- Published the [magazine landing page](https://byftr.com/future_magazine/) and nested [Beta 01](https://byftr.com/future_magazine/beta001/) and [Beta 02](https://byftr.com/future_magazine/beta002/) beneath it. The earlier issue URLs redirect. Both issues link back to the landing page.
+- Published Bill’s edited Beta 02 story copy and commentary below the eight web cards, with source links and image credits. The web images carry the headline, counter and logo. Verified the text and all eight updated images on the live site.
+- Beta 02 platform exports and caption files are filed in the Desktop issue folder under `03_FINAL` and `01_EDITORIAL`. For future issues, use the Google Docs handoff and web publishing rules in the [README](README.md).
+
+---
+
 ## 2026-12-01 — Beta 02 export decisions and Beta 03 production workflow
 
 **Recorded by Codex:** 2026-12-01 22:03 CST / 2026-12-01 06:03 PST / 2026-12-01 09:03 EST
