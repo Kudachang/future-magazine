@@ -62,6 +62,27 @@ These are **working criteria**, not locked rules.
 
 These are **research references**, not brand or format templates. Their audiences and economics are not evidence that FUTURE MAGAZINE will achieve the same outcomes.
 
+### Beta 03 research source leads
+
+The [Beta 03 Round 01 entry](MAGAZINE_DEVELOPMENT_LOG.md) records Bill’s expanded brief. For the beta, the target of 18 candidates applies per three-day round. Search globally in native languages and give Bill a broad pool to curate. Dedicated image sourcing follows his shortlist.
+
+Treat the following as discovery leads from Daily 18. Confirm each story’s facts with the original creator, brand, venue, organizer or other primary source.
+
+| Area | Discovery leads |
+|---|---|
+| AIGC films, music videos and visuals | Curious Refuge, AI Film Festival, Runway showcases, Higgsfield community, Civitai |
+| Motion design and CGI | Stash, Motionographer, 1.4, Promonews |
+| Contemporary art | Artnet, ARTnews, ArtReview, The Art Newspaper |
+| Street art | StreetArtNews, Juxtapoz, Urban Nation |
+| Digital art | NOWNESS, Rhizome, Creative Applications Network, Feral File |
+| Advertising activations and PR stunts | Adweek, Campaign, Contagious, Creative Review, The One Club |
+| Fashion and design | SHOWstudio, 032c, Dazed, Hypebeast, Highsnobiety, WWD |
+| Creative spectacle and business innovation | Creative studio portfolios, experiential agencies, production houses, independent creators, and original product or company announcements |
+
+Search creators’ own work on Instagram, Vimeo, Behance, YouTube and X alongside regional and native-language sources.
+
+Historical reference leads include Kim Jones’s Dior collaboration with Hajime Sorayama and its monumental runway robot, and Louis Vuitton’s Yayoi Kusama collaboration, including robotic artist installations and Tokyo anamorphic 3D displays. The separate recollection of an artist who painted dogs remains unidentified.
+
 ## Editorial and production workflow
 
 1. **Discover and verify.** The assigned research AI (Codex or ChatGPT) prepares 18 distinct story candidates daily across a broad editorial range. For each, include a concise angle, a direct original-source URL, a visual or media link, the date, supporting sources where useful, and any verification gaps. Check dates, claims, and evidence of virality.
